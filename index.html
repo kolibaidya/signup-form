@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+    <!-- link tailwindcss -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="image/login icon.png" type="image/x-icon">
+</head>
+<!-- login form start -->
+
+        <!-- container background -->
+<body class="bg-gradient-to-r from-blue-200 to-indigo-400  min-h-screen flex items-center justify-center px-4">
+
+            <!-- form background -->
+    <div class="bg-white p-8 rounded-2xl shadow-2xl max-w-md w-full">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Welcome Back</h2>
+
+        <form class="space-y-5">
+
+            <!-- form email -->
+            <div>
+                <label for="email" class="block mb-1 text-gray-600 font-medium">Email</label>
+                <input type="email" id="email" placeholder="you@example.com"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg" required />
+            </div>
+
+                    <!-- form password -->
+            <div>
+                <label for="password" class="block mb-1 text-gray-600 font-medium">Password</label>
+                <input type="password" id="password" placeholder="••••••••"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg" required />
+            </div>
+
+            <!-- form text remember me -->
+
+            <div class="flex justify-between items-center text-sm">
+                <label class="flex items-center">
+                    <input type="checkbox" class="mr-2" />
+                    Remember me
+                </label>
+
+                <!-- form text forgot password -->
+
+                <a href="#" class="text-indigo-600">Forgot Password?</a>
+            </div>
+                    <!-- form button -->
+
+            <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold ">
+                Sign In
+            </button>
+        </form>
+                    <!-- form text -->
+                     
+        <p class="text-sm text-center text-gray-600 mt-6">
+            Don’t have an account?
+            <a href="#" class="text-indigo-600">Sign up</a>
+        </p>
+    </div>
+    <!-- login form end -->
+</body>
+
+</html>
